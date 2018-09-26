@@ -21,11 +21,14 @@ O capítulo 5 do artigo apresenta a avaliação de roteamento e controle de cong
 
 ### Figura 9 
 
-Apresenta os resultados dos testes realizados com Equal-cost multi-path routing (ECMP) com 8 e 64 vias e K-shortest paths (kSP). Os autores argumentam que o ECMP de 64 vias não tem o desempenho muito melhor que o ECMP de 8 vias quando comparados. Já o KPS utilizado para os teste tem maior beneficio para o Jellyfish, já que pode utilizar caminhos mais longos, para isso é utilizados um algorítimo sem loops, e é definido K = 8 caminhos. Os resultados podem ser observados na figura abaixo.  
-
-![](https://pandao.github.io/editor.md/images/logos/editormd-logo-180x180.png)
+Apresenta os resultados dos testes realizados com Equal-cost multi-path routing (ECMP) com 8 e 64 vias e K-shortest paths (kSP). Os autores argumentam que o ECMP de 64 vias não tem o desempenho muito melhor que o ECMP de 8 vias quando comparados. Já o KPS utilizado para realiza os teste tem maior beneficio para o Jellyfish, já que pode utilizar caminhos mais longos, para isso é utilizados um algorítimo sem loops, e é definido K = 8 caminhos. Os resultados podem ser observados na figura abaixo.  
 
 ![](https://github.com/carlosapepe/TP1/blob/master/Figura%209.png)
+
+### Tabela 1 
+
+Apresenta um comparativos entre as topologias Fat tree e Jellyfish. Os resultados da utilização do controle de congestionamento utilizando TPC padrão com 1 e 8 fluxo por servidores e também com o MPTCP usando o valor recomentando de 8 sub fluxos. Assim é possível verificar a média de taxa de transferência dos servidores.  
+
 
 
 
