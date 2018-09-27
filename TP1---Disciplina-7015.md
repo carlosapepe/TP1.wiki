@@ -70,8 +70,14 @@ Deis de Como pode ser observado nos testes realizados a reprodução da figura 9
 ![](https://github.com/carlosapepe/TP1/blob/master/fig9.svg)
 
 
+Inicialmente para reprodução da tabela 1 foram utilizados os mesmo parâmetros escolhidos pelos autores, entretanto com a limitação de recursos computacionais encontrada foi necessários fazer uma adaptação para chegar em um resultado.  Assim, para possibilitar a realização dos testes  foram definidos alguns padrões como pode ser observado na tabela a abaixo. 
 
-
+| Controle de Congestionamento | Fat-tree (686 svrs)ECMP  | Jellyfish (10 svrs)  ECMP | Jellyfish (100 svrs)  8-shortest paths | Jellyfish (30 svrs)  ECMP | Jellyfish (30 svrs) 8- Shortest paths |
+|:----------------------------:|:------------------------:|:-------------------------:|:--------------------------------------:|:-------------------------:|---------------------------------------|
+|          TCP 1 flow          |                          |           48,10%          |                 49,1 %                 |           12,11%          |                 45,44%                |
+|          TPC 4 Flow          |                          |                           |                 85,37 %                |          87,03 %          |                 62,82%                |
+|          TCP 8 flow          |                          |                           |                 65,70 %                |          52,45 %          |                52,45 %                |
+|       MPTCP 8 subflows       |                          |                           |                                        |                           |                                       |
 
 ### Dificuldade 
 
