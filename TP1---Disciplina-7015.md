@@ -90,6 +90,7 @@ Inicialmente para reprodução da tabela 1 foram utilizados os mesmos parâmetro
 
 Os resultados obtidos podem ser observados na tabela abaixo. Quando comparados aos resultados originais o TPC 1 fluxo com ECMP e 8-shortes apresentou resultados acima dos obtidos pelos autores, já o TCP 8 fluxos apresentou uma pequena variação dos resultados originais. Por fim, o MPTCP 8 subfluxos foi o que apresentou maior variação nos resultados obtidos. 
 
+
 | Controle de Congestionamento  | Jellyfish (10 svrs) ECMP 8 | Jellyfish (10 svrs) 8-shortest paths |
 |:------------------------------:|:--------------------------:|:------------------------------------:|
 |          TCP 1 fluxos          |           91,23%           |                89,03%                |
