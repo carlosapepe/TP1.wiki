@@ -32,6 +32,7 @@ Com os objetivos de demonstrar a eficiência da Jellyfish os autores realizaram 
 
 ![](https://github.com/carlosapepe/TP1/blob/master/Tabela1.png)
 
+***
 ### Instalação e testes
 
 Para a implementação foi realizada uma pesquisa buscando encontrar repositórios que pudessem conter o código, assim foram encontrados alguns no github:
@@ -58,17 +59,13 @@ A partir desse conjunto de ferramentas instaladas foi possível dar início aos 
 
 Para executar a figura 9 utilize os seguintes comandos: 
 
-```
+
 Abra o terminal e digite: 
-```
-```
-Ctrl + Alt + t 
-```
 ```
 cd TP1/pox/ext
 ```
 ```
-sudo python ./graph.py
+sudo python ./grafico.py
 ```
 
 O resultado obtido a partir do teste demonstra uma igualdade encontrada na realização, já que foi obtido um resultado muito próximo ao original. Isso comprova o êxito no experimento da figura 9 como pode ser observado na imagem abaixo.  
@@ -77,12 +74,7 @@ O resultado obtido a partir do teste demonstra uma igualdade encontrada na reali
 
 Para executar a tabela 1 utilize os seguintes comandos:
 
-```
-Abra o terminal e digite:
-```
-```
-Ctrl + Alt + t 
-```
+* Abra o terminal e digite:
 ```
 cd TP1/pox/ext
 ```
@@ -90,13 +82,22 @@ cd TP1/pox/ext
 sudo ./run.sh
 ```
 
-Inicialmente para reprodução da tabela 1 foram utilizados os mesmos parâmetros escolhidos pelos autores, entretanto com a limitação de recursos computacionais encontrada foi necessário fazer uma adaptação para chegar em um resultado.  Assim, para possibilitar a realização dos testes foram definidos alguns padrões como pode ser observado na tabela a abaixo.
+Inicialmente para reprodução da tabela 1 foram utilizados os mesmos parâmetros escolhidos pelos autores, entretanto com a limitação de recursos computacionais encontrada foi necessário fazer uma adaptação para chegar em um resultado.  Assim, para possibilitar a realização dos testes foram definidos alguns padrões.
+
+* Para obtenção dos resultados da tabela 1, foram realizadas 5 simulações para cada cenário e feita a média aritmética simples dos valores obtidos.
+
+* Os testes foram realizados com 10 servidores, a escolha desse número se deu pela capacidade de  processamento da máquina que não suportou um numero maior de servidores.
+
+Os resultados obtidos podem ser observados na tabela abaixo. Quando comparados aos resultados originais o TPC 1 fluxo com ECMP e 8-shortes apresentou resultados acima dos obtidos pelos autores, já o TCP 8 fluxos apresentou uma pequena variação dos resultados originais. Por fim, o MPTCP 8 subfluxos foi o que apresentou maior variação nos resultados obtidos. 
 
 | Controle de Congestionamento  | Jellyfish (10 svrs) ECMP 8 | Jellyfish (10 svrs) 8-shortest paths |
 |:------------------------------:|:--------------------------:|:------------------------------------:|
 |          TCP 1 fluxos          |           91,23%           |                89,03%                |
 |          TCP 8 fluxos          |           92,41%           |                84,03%                |
 |        MPTCP 8 subflows        |           53,98%           |                47,74%                |
+
+A diferença dos resultados já era esperando, já que os cenários de avaliação não foram diretamente os mesmos do artigo original em particular o numero de servidores, que foram reduzidos a 10 para cada teste. 
+***
 
 ### Dificuldades e Análises 
 
@@ -105,7 +106,7 @@ Diversas informações do experimento não são bem especificadas pelos autores 
 Para construir os cenários de avaliação é necessário ter um conhecimento prévio em sistemas Linux, já que fundamental para o experimento a compilação do kernel MPTCP. Bem como no emulador de redes mininet para construção de cenários que pode ser realizado juntamente com o Python. O Python hoje é umas das linguagens mais utilizadas para criação de scripts, com ele foi possível tratar os dados e construir os algoritmos de roteamento. 
 
 A grande dificuldade encontrar foi a reprodução da topologia fat tree, já que não foi possível fazer a implementação para melhor avaliar os resultados.  Além disso, a limitação dos recursos computacionais foi um grande entrave para ter um melhor aproveitamento nos resultados. 
-
+***
 ### Configurações do ambiente de se simulação 
 
 **Configurações de hardware**:
