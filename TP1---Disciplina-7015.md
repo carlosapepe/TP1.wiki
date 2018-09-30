@@ -111,6 +111,6 @@ A grande dificuldade encontrar foi a reprodução da topologia fat tree, já que
 * 7 MPTCP versão 4.14.70
 
 Bibliotecas necessárias: 
-graphviz: software para visualização de grafos (Não obrigatório) 
-networkx: Pacote para criação, manipulação e estudo de estruturas dinâmicas. Utilizado para criação de grafos.
-netaddress: Possibilita criar, manipular e operar endereços de rede IP
+* graphviz: software para visualização de grafos (Não obrigatório) 
+* networkx: Pacote para criação, manipulação e estudo de estruturas dinâmicas. Utilizado para criação de grafos.
+* netaddress: Possibilita criar, manipular e operar endereços de rede IP
